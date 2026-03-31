@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Product Aggregator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <header class="glass-header">
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-cube"></i>
+                <span>Nexus</span>
+            </div>
+            <nav>
+                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                <button class="icon-btn"><i class="fa-regular fa-user"></i></button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Find the Best Deals <br><span class="gradient-text">Across the Web</span></h1>
+            <p class="subtitle">Search millions of products from your favorite stores in one place.</p>
+
+            <div class="search-container glass-panel">
+                <i class="fa-solid fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search for laptops, phones, shoes...">
+                <button id="searchBtn" class="primary-btn">Search</button>
+            </div>
+        </section>
+
+        <section class="content-area">
+            <aside class="filters glass-panel">
+                <h3>Filters</h3>
+                <div class="filter-group">
+                    <label>Price Range</label>
+                    <div class="range-slider">
+                        <input type="range" min="0" max="5000" value="5000" class="slider">
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Store</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-container">Amazon
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="checkbox-container">Vatan Bilgisayar
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="checkbox-container">A101
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="checkbox-container">Şok
+                            <input type="checkbox" checked>
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="results-section">
+                <div class="results-header">
+                    <h2 id="resultsTitle">Trending Products</h2>
+                    <div class="sort-dropdown">
+                        <span>Sort by:</span>
+                        <select>
+                            <option>Relevance</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="productGrid" class="product-grid">
+                    <!-- Products will be injected here by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

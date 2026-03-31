@@ -1,0 +1,6 @@
+container=div[data-component-type='s-search-result']
+title=h2 a span
+price_whole=span.a-price-whole
+price_fraction=span.a-price-fraction
+link=h2 a
+image=img.s-image

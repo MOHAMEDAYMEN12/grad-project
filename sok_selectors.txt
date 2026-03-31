@@ -1,0 +1,6 @@
+container=a[href^='/']
+title=div
+price=span
+image=img
+note=Search for 'cep telefonu' mostly returns accessories. Selectors are based on the search results page.
+specific_container_hint=Look for 'a' tags that are children of div elements in the product grid.

@@ -1,0 +1,5 @@
+ID: 482 | Name: iPhone 16 128 GB Akıllı Telefon Beyaz | Price: 62999.00 | Link: https://www.vatanbilgisayar.com/iphone-16-128-gb-akilli-telefon-beyaz.html
+ID: 481 | Name: Samsung Galaxy S25 FE 8/256 Gb Akıllı Telefon Lacivert | Price: 31349.00 | Link: https://www.vatanbilgisayar.com/samsung-galaxy-s25-fe-8-256-gb-akilli-telefon-lacivert.html
+ID: 480 | Name: Xiaomi Redmi 15C 8+256GB Siyah Akıllı Telefon | Price: 9499.00 | Link: https://www.vatanbilgisayar.com/xiaomi-redmi-15c-8-256gb-siyah-akilli-telefon.html
+ID: 479 | Name: Samsung Galaxy A36 5G 8/256 GB Akıllı Telefon Gri | Price: 17499.00 | Link: https://www.vatanbilgisayar.com/samsung-galaxy-a36.html
+ID: 478 | Name: Samsung Galaxy S25 FE 8/256 Gb Akıllı Telefon Buz Mavisi | Price: 31349.00 | Link: https://www.vatanbilgisayar.com/samsung-galaxy-s25-fe-8-256-gb-akilli-telefon-buz-mavisi.html

@@ -1,0 +1,33 @@
+print(" Welcome to iShop calculator ")
+
+n = int(input("How many items are there in your basket today?\n"))
+print("Let's get to counting them ....")
+
+basket = []
+sum_price = 0
+
+for i in range (1, n + 1):
+ 
+ name = input(...)
+ price = float(input(...))
+
+
+basket.append(name)
+sum_price= sum_price + price
+
+
+show_items = input ("Would you like to see your entire basket items? ")
+
+if show_items =="yes":
+  print (basket)
+
+show_total =input ("Would you like to see how much it'll cost")
+
+
+if show_total =="yes":
+
+ print ("$"+str(sum_price))
+
+ 
+
+ 
